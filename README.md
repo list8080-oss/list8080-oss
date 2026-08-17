@@ -8,6 +8,8 @@ a workspace for working with text, code, and AI.
 I am also working on a novel under the working title
 *Chronicle of Old Yar*.
 
+Contact: [inprincipio.project@gmail.com](mailto:inprincipio.project@gmail.com)
+
 <p align="center">
   <img src="./assets/page-grid.svg" alt="A page in a notebook" width="100%">
 </p>
