@@ -1,12 +1,17 @@
-<p align="center">
-  <a href="https://github.com/list8080-oss/InPrincipio">
-    <img src="./assets/inprincipio-logo.png" alt="Open InPrincipio" width="360">
-  </a>
-</p>
+# KDV
+
+Writer and web coder.
+
+I am currently building [InPrincipio](https://github.com/list8080-oss/InPrincipio) —
+a workspace for working with text, code, and AI.
+
+I am also working on a novel under the working title
+*Chronicle of Old Yar*.
 
 <p align="center">
-  <strong>InPrincipio</strong><br>
-  <em>Stories, interfaces, and tools for focused work.</em>
+  <a href="https://github.com/list8080-oss/InPrincipio">
+    <img src="./assets/inprincipio-logo.png" alt="Open InPrincipio" width="88">
+  </a>
 </p>
 
 ---
@@ -21,10 +26,6 @@ A workspace for working with text, code, and AI.
 
 A novel in progress.
 
-<p align="center">
-  Click the emblem above to open InPrincipio.
-</p>
-
 <details>
 <summary><strong>Русский</strong></summary>
 
@@ -37,9 +38,5 @@ A novel in progress.
 ### *Хроника Старого Яра*
 
 Книга в работе.
-
-<p align="center">
-  Нажми на эмблему выше, чтобы открыть InPrincipio.
-</p>
 
 </details>
