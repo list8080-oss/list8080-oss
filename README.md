@@ -1,8 +1,11 @@
 <p align="center">
-  <img src="./assets/kdv-header.svg" alt="KDV — Writer and web coder" width="100%">
+  <a href="https://github.com/list8080-oss/InPrincipio">
+    <img src="./assets/inprincipio-logo.png" alt="Open InPrincipio" width="360">
+  </a>
 </p>
 
 <p align="center">
+  <strong>InPrincipio</strong><br>
   <em>Stories, interfaces, and tools for focused work.</em>
 </p>
 
@@ -19,7 +22,7 @@ A workspace for working with text, code, and AI.
 A novel in progress.
 
 <p align="center">
-  <a href="https://github.com/list8080-oss/InPrincipio"><strong>Open InPrincipio →</strong></a>
+  Click the emblem above to open InPrincipio.
 </p>
 
 <details>
@@ -36,7 +39,7 @@ A novel in progress.
 Книга в работе.
 
 <p align="center">
-  <a href="https://github.com/list8080-oss/InPrincipio"><strong>Открыть InPrincipio →</strong></a>
+  Нажми на эмблему выше, чтобы открыть InPrincipio.
 </p>
 
 </details>
