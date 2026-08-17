@@ -9,12 +9,8 @@ I am also working on a novel under the working title
 *Chronicle of Old Yar*.
 
 <p align="center">
-  <a href="https://github.com/list8080-oss/InPrincipio">
-    <img src="./assets/inprincipio-logo.png" alt="Open InPrincipio" width="88">
-  </a>
+  <img src="./assets/page-grid.svg" alt="A page in a notebook" width="100%">
 </p>
-
----
 
 ## In progress
 
@@ -25,6 +21,12 @@ A workspace for working with text, code, and AI.
 ### *Chronicle of Old Yar*
 
 A novel in progress.
+
+<p align="center">
+  <a href="https://github.com/list8080-oss/InPrincipio">
+    <img src="./assets/inprincipio-logo.png" alt="Open InPrincipio" width="88">
+  </a>
+</p>
 
 <details>
 <summary><strong>Русский</strong></summary>
