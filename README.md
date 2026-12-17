@@ -4,18 +4,15 @@
 
 # KDV
 
-Writer and web coder.
+I write books, make games, and build tools for working with text and code.
+
+## Sea Rangers
+
+A game set in the world of Pelena. I'm currently working on the island where Jack starts with a simple shelter and gradually builds up his homestead.
 
 ## InPrincipio
 
-**[InPrincipio](https://github.com/list8080-oss/InPrincipio)** — a desktop app
-(Tauri + React) that runs one piece of manuscript or code past several AI
-models at once — Claude, Codex, Cursor, OpenCode — so you can compare their
-answers side by side and pick what's actually better.
-
-It grew out of writing a novel with AI help and finding that no single model
-was reliably right, and that switching between four chat windows to check was
-worse than the problem it solved.
+**[InPrincipio](https://github.com/list8080-oss/InPrincipio)** is a desktop app for sending the same piece of manuscript or code to several AI assistants and comparing their answers side by side. It grew out of work on my novel.
 
 ## Chronicle of Old Yar
 
@@ -40,23 +37,19 @@ A novel in progress. Working title.
 
 # KDV
 
-Пишу книгу и код для веба.
+Пишу книги, делаю игры и разрабатываю инструменты для работы с текстом и кодом.
+
+## «Морские рейнджеры»
+
+Игра в мире Пелены. Сейчас работаю над островом, где Джек начинает с простого укрытия и постепенно обустраивает своё хозяйство.
 
 ## InPrincipio
 
-**[InPrincipio](https://github.com/list8080-oss/InPrincipio)** — настольное
-приложение (Tauri + React), которое прогоняет один и тот же кусок рукописи
-или кода через несколько ИИ-моделей сразу — Claude, Codex, Cursor,
-OpenCode, — чтобы можно было сравнить ответы рядом и взять то, что
-действительно лучше.
-
-Выросло из работы над книгой с ИИ: оказалось, что ни одна модель не бывает
-права стабильно, а переключаться между четырьмя окнами ради проверки — хуже
-самой задачи.
+**[InPrincipio](https://github.com/list8080-oss/InPrincipio)** — настольное приложение, в котором можно дать один фрагмент рукописи или кода нескольким ИИ-ассистентам и сравнить их ответы рядом. Оно выросло из работы над моей книгой.
 
 ## «Хроника Старого Яра»
 
-Книга в работе. Название рабочее.
+Роман в работе. Название пока рабочее.
 
 <br>
 
